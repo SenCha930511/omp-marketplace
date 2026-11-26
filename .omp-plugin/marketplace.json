@@ -19,6 +19,22 @@
       },
       "homepage": "https://github.com/SenCha930511/pi-model-sync",
       "categories": ["extensions", "model-routing"]
+    },
+    {
+      "name": "omp-pstack",
+      "description": "pstack skills, Poteto Mode, and bundled agents for omp (oh-my-pi).",
+      "version": "0.2.0",
+      "source": {
+        "source": "github",
+        "repo": "SenCha930511/omp-pstack",
+        "ref": "v0.2.0",
+        "sha": "e45be70aa25e8920fe9561a57c527a87a1045f73"
+      },
+      "author": {
+        "name": "SenCha930511"
+      },
+      "homepage": "https://github.com/SenCha930511/omp-pstack",
+      "categories": ["skills", "agents", "extensions"]
     }
   ]
 }
