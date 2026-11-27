@@ -23,12 +23,12 @@
     {
       "name": "omp-pstack",
       "description": "pstack skills, Poteto Mode, and bundled agents for omp (oh-my-pi).",
-      "version": "0.3.2",
+      "version": "0.3.3",
       "source": {
         "source": "github",
         "repo": "SenCha930511/omp-pstack",
-        "ref": "v0.3.2",
-        "sha": "bccb1c197ef5b6b3d6259a43ddcfff7979182636"
+        "ref": "v0.3.3",
+        "sha": "1c4e304aecd9f3e6a26d8774ff4b44b0b7c2d6e8"
       },
       "author": {
         "name": "SenCha930511"
